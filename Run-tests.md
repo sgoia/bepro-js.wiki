@@ -1,2 +1,2 @@
 ## How to setup everything to run tests:<br/>
-- Make sure you have truffle installed.
+- Run npm command: Make sure you have truffle installed.
