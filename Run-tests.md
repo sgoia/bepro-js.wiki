@@ -1,6 +1,12 @@
 ## How to setup everything to run tests:<br/>
-1. Run ```ganache``` and config server and port to reflect what we have in ```./truffle-config.js```<br/>
+1. In a new terminal window:<br/>
+Run ```ganache``` and config server and port to reflect what we have in ```./truffle-config.js```<br/>
 or<br/>
-Run ```ganache-cli```, you also have options to set port with ```-p``` / ```--port``` flag, defaults to 8545.
-2. Run npm command: ```npm run pretest```
-3. Run npm command: ```npm run test```
+Run ```ganache-cli```, you also have options to set port with ```-p``` / ```--port``` flag, defaults to 8545.<br/>
+
+2. Open new terminal window in <project_folder><br/>
+3. Run npm command: ```npm run pretest```
+4. Run npm command: ```npm run test```
+
+NOTE: If you need to recompile smart contracts run the command: ```truffle compile --all```<br/>
+```--all```: Compile all contracts instead of only the contracts changed since last compile.
