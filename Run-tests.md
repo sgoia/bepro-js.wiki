@@ -1,5 +1,5 @@
 ## How to setup everything to run tests:<br/>
-1. Run ganache/ganache-cli<br/>
+1. Run ganache/ganache-cli (install manually any of them, none are included in npm package.json file)<br/>
 Run ```ganache``` (GUI) and config server and port to reflect what we have in ```./truffle-config.js```<br/>
 or<br/>
 Run ```ganache-cli``` in a terminal window, you also have options to set port with ```-p``` / ```--port``` flag, defaults to 8545.<br/>
