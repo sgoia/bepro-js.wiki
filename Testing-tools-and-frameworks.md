@@ -1,0 +1,4 @@
+## Tools/frameworks we use:<br/>
+- [mocha](https://mochajs.org/), a feature-rich JavaScript test framework running on Node.js and in the browser.<br/>
+- [truffle](https://www.trufflesuite.com/) for smart contracts testing, it's a development environment, testing framework and asset pipeline for ETH blockchain.<br/>
+- [ganache](https://www.trufflesuite.com/ganache) or [ganache-cli](https://github.com/trufflesuite/ganache-cli), A personal/local blockchain for Ethereum development you can use to deploy contracts, develop your applications, and run tests. It is available as both a desktop application as well as a command-line tool [ganache-cli](https://github.com/trufflesuite/ganache-cli) (formerly known as the TestRPC).
