@@ -2,11 +2,10 @@
 1. Run ganache/ganache-cli<br/>
 Run ```ganache``` (GUI) and config server and port to reflect what we have in ```./truffle-config.js```<br/>
 or<br/>
-Run ```ganache-cli``` in a terminal window in <project_folder>, you also have options to set port with ```-p``` / ```--port``` flag, defaults to 8545.<br/>
+Run ```npm run ganache:start``` in a terminal window in <project_folder>, it will start ganache-cli local blockchain on port 8545 by default.<br/>
 
 2. Open new terminal window in <project_folder><br/>
-3. Run npm command: ```npm run pretest```
-4. Run npm command: ```npm run test```
+3. Run npm command: ```npm run test```
 
 NOTE: If you need to recompile smart contracts run the command: ```truffle compile --all```<br/>
 ```--all```: Compile all contracts instead of only the contracts changed since last compile.
